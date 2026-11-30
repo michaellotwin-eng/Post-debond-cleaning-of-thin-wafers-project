@@ -1,0 +1,4 @@
+mode,tested,none_visible,local,widespread,untested
+spray_60s,5,1,4,0,2
+two_fluid_60s,5,5,0,0,2
+spray_300s,5,5,0,0,2

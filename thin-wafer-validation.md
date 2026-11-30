@@ -4,6 +4,8 @@ The engineering decision is whether a shorter spray can meet a product's residue
 
 ## Proposed comparison
 
+On 50 µm copper-post silicon, the p-menthane two-fluid clean removed visible resin in five of five tested stack examples at 60 s. The liquid-only clean at the same duration did so in one. This is a reason to include delivery mode as a trial factor if the tool and frame support it. The p-menthane result supplies no AZ920 particle or consumption data. [Release and cleanup tests](https://data.epo.org/publication-server/rest/v1.2/publication-dates/20170802/patents/EP3038148NWB1/document.pdf#page=16)
+
 | Comparison | What to match | Decision it supports |
 |---|---|---|
 | Current qualified process vs candidate spray | Debond lot, product surface, support, rinse, dry and scan recipe | Does the candidate meet the site's particle and residue criteria on released material? |

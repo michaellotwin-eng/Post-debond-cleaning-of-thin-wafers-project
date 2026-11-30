@@ -2,7 +2,9 @@
 
 For a 200 nm laser-release coating on silicon, a 60 s spray and a 120 s stream produced comparable residual particle counts in a published cleaning study. The spray dispensed **0.50 L of AZ920 per wafer**, versus **2.00 L** for the stream. Extending the spray to 120 s raised the dispense to 1.00 L and brought the count below 600 particles larger than 120 nm. These measurements identify candidates for a thin-wafer trial. The wafers in the particle study were coated and baked silicon monitors.
 
-[Executed analysis notebook](reproduce.ipynb) · [Results CSV](results/cleaning-comparison.csv) · [Measurement notes](data/measurement-notes.md) · [Thin-wafer validation design](thin-wafer-validation.md)
+On **50 µm silicon wafers cleaned after release on dicing frames**, a separate experiment found no visible adhesive in all five tested laminate examples after one minute with a nitrogen–solvent spray. A one-minute liquid spray left local residue in four examples. The difference identifies delivery mode as a variable worth testing on the actual wafer stack. [Thin-wafer data, Table 1](https://data.epo.org/publication-server/rest/v1.2/publication-dates/20170802/patents/EP3038148NWB1/document.pdf#page=18)
+
+[White paper (PDF)](Post-Debond-Cleaning-White-Paper.pdf) · [Editable paper (Word)](Post-Debond-Cleaning-White-Paper.docx) · [Executed notebook](reproduce.ipynb) · [Measurement notes](data/measurement-notes.md)
 
 ## Cleaning time, solvent use and particle counts
 
@@ -22,12 +24,30 @@ Bahena et al. used mesitylene on the bonding film and AZ920 on the release coati
 
 **Bonding film.** B produced the lowest count after soaking and spraying. C used over three times B's dispensed volume and left roughly six times as many particles. Both the soak and spray duration changed between B and C. The bath volume and replenishment rate are unknown, so the volume column alone cannot rank their total solvent consumption. In A, optical microscopy appeared clean even though the scanner overloaded.
 
+For B to use less fresh mesitylene than C, its allocated bath consumption must be **below 1.75 L per wafer**, assuming equal other solvent losses. This break-even value is the difference between their active dispense volumes (2.50 − 0.75 L). A fab could test it from measured makeup, changeouts and wafer throughput.
+
+## Residue on released thin wafers
+
+| Cleaning mode on a taped frame | Examples with no visible resin | Examples with local resin |
+|---|---:|---:|
+| Liquid spray, 60 s | 1 of 5 | 4 of 5 |
+| Nitrogen–liquid spray, 60 s | 5 of 5 | 0 of 5 |
+| Liquid spray, 300 s | 5 of 5 | 0 of 5 |
+
+All three modes used p-menthane followed by an IPA rinse. The two-fluid method matched the five-minute liquid spray on visual inspection with four fewer minutes of active cleaning. Flow rates were unavailable, so solvent savings cannot be calculated for this series. The denominator counts adhesive-stack examples. Two additional stacks lacked cleanup results. [Example-level data](data/released-wafer-residue.csv) · [Calculated totals](results/residue-by-mode.csv)
+
+![Solvent use and particle counts on coated monitors, alongside cleaning grades for released wafers](figures/cleaning-outcomes.png)
+
 ## What changes on a thinned product wafer?
 
 A TriQuint Richardson study describes a six-inch acoustic-device process that thinned substrates to as little as 100 µm. After debond, the team cleaned wafers on taped frames using repeated dynamic dispenses. Solvent puddles could make the tape sag and cause vacuum errors. This gives a practical criterion for the next comparison alongside particles and residue: can the wafer complete the clean on its support without a handling fault? The TriQuint process used a different adhesive and remover. [Bhatia et al., CS MANTECH 2013, pp. 51–52](https://csmantech.org/wp-content/acfrcwduploads/field_5e8cddf5ddd10/post_2531/017.pdf)
 
+Xu et al. observed release-layer fragments lodged between solder bumps near a wafer edge after laser debond and cleaning. That finding motivates targeted edge and bump inspection alongside the whole-wafer count. A process engineer can then distinguish a chemistry or topography problem from a frame-handling problem before increasing spray time. [Xu et al., Figures 9–11](https://microsi.com/wp-content/uploads/2020/09/A_Novel_Design_of_Temporary_Bond_Debond_Adhesive_Technology_for_Wafer-Level_Assembly.pdf) · [Proposed qualification study](thin-wafer-validation.md)
+
 ## Reproduction
 
 Run `python analyze.py` from the repository root with Python 3. The calculation uses the standard library and works offline. The notebook uses the same analysis function and reports the paired time and volume comparisons. [Reported processing conditions](data/conditions.csv) · [Figure coordinates and count bounds](data/particle_readings.csv)
+
+To regenerate the figure, install the packages in `requirements-figures.txt` and run `python plot_results.py`. [Monitor results CSV](results/cleaning-comparison.csv) · [Released-wafer results CSV](results/residue-by-mode.csv)
 
 The [MIT license](LICENSE) covers the original project code and documentation. The source publications retain their own terms.

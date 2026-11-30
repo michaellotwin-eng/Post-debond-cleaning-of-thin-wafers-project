@@ -43,14 +43,30 @@ def compare():
     return comparisons
 
 
-def main():
-    rows = compare()
-    destination = ROOT / "results/cleaning-comparison.csv"
+def residue_summary():
+    """Count tested laminate examples by visual grade for each cleanup mode."""
+    examples = read_rows(ROOT / "data/released-wafer-residue.csv")
+    summary = []
+    for mode in ("spray_60s", "two_fluid_60s", "spray_300s"):
+        counts = dict.fromkeys(("none_visible", "local", "widespread", "untested"), 0)
+        for example in examples:
+            counts[example[mode]] += 1
+        summary.append({"mode": mode, "tested": len(examples) - counts["untested"], **counts})
+    return summary
+
+
+def write_results(filename, rows):
+    destination = ROOT / "results" / filename
     destination.parent.mkdir(exist_ok=True)
     with destination.open("w", encoding="utf-8", newline="") as output:
         writer = csv.DictWriter(output, fieldnames=rows[0], lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
+
+
+def main():
+    write_results("cleaning-comparison.csv", compare())
+    write_results("residue-by-mode.csv", residue_summary())
 
 
 if __name__ == "__main__":

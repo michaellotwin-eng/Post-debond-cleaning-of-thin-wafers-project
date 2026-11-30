@@ -1,0 +1,8 @@
+example,device_side_resin,device_side_resin_um,spray_300s,spray_60s,two_fluid_60s
+1,A-1,2,none_visible,none_visible,none_visible
+2,A-2,5,none_visible,local,none_visible
+3,A-2,5,none_visible,local,none_visible
+4,A-2,5,none_visible,local,none_visible
+5,A-2,5,none_visible,local,none_visible
+comparative_1,A-2,5,untested,untested,untested
+comparative_2,A-2,5,untested,untested,untested
