@@ -1,0 +1,8 @@
+test,material,coating_nm,solvent,soak_min,delivery,dispense_s,flow_ml_min,particle_cutoff_nm,particle_note
+A,BrewerBOND 230,20000,mesitylene,45,stream,90,1000,150,Overloaded scan; count >130000
+B,BrewerBOND 230,20000,mesitylene,45,spray,90,500,150,Lowest count in the 230 series
+C,BrewerBOND 230,20000,mesitylene,0,spray,300,500,150,About 6 times B
+D,BrewerBOND 701,200,AZ920,0,stream,60,1000,120,Highest count in the 701 series
+E,BrewerBOND 701,200,AZ920,0,stream,120,1000,120,More than 5-fold reduction from D
+F,BrewerBOND 701,200,AZ920,0,spray,60,500,120,Comparable to E in the source discussion
+G,BrewerBOND 701,200,AZ920,0,spray,120,500,120,Count <600; more than 3-fold reduction from F
