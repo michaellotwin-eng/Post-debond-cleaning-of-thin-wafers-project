@@ -1,8 +1,8 @@
-test,material,delivery,soak_min,dispense_s,dispensed_L,particle_cutoff_nm,particles_per_scanned_wafer,count_basis
-A,BrewerBOND 230,stream,45,90,1.50,150,>130000,reported bound
-B,BrewerBOND 230,spray,45,90,0.75,150,500,approximate figure reading
-C,BrewerBOND 230,spray,0,300,2.50,150,3200,approximate figure reading
-D,BrewerBOND 701,stream,0,60,1.00,120,8900,approximate figure reading
-E,BrewerBOND 701,stream,0,120,2.00,120,1700,approximate figure reading
-F,BrewerBOND 701,spray,0,60,0.50,120,2000,approximate figure reading
-G,BrewerBOND 701,spray,0,120,1.00,120,<600,reported bound
+test,material,delivery,soak_min,dispense_s,dispensed_L,particle_cutoff_nm,particles_per_scanned_wafer,count_basis,one_pixel_low,one_pixel_high
+A,BrewerBOND 230,stream,45,90,1.50,150,>130000,reported bound,,
+B,BrewerBOND 230,spray,45,90,0.75,150,500,approximate figure reading,500,600
+C,BrewerBOND 230,spray,0,300,2.50,150,3200,approximate figure reading,3100,3200
+D,BrewerBOND 701,stream,0,60,1.00,120,8900,approximate figure reading,8700,9100
+E,BrewerBOND 701,stream,0,120,2.00,120,1700,approximate figure reading,1500,1900
+F,BrewerBOND 701,spray,0,60,0.50,120,2000,approximate figure reading,1900,2200
+G,BrewerBOND 701,spray,0,120,1.00,120,<600,reported bound,,

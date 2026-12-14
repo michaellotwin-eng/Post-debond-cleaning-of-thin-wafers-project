@@ -14,6 +14,8 @@ Bahena et al. screened solvents on coupons, checked rinse compatibility on parti
 
 The CSV contains vertical pixel positions from a single rendering of PDF page 5 at the publisher's page-width setting. Each bar uses the zero tick and the 10,000 tick from its own plot. The linear estimate is 10,000 × (zero − bar top) / (zero − upper tick), rounded to the nearest 100 particles. One vertical pixel corresponds to about 51 particles in Figure 5 and 185 in Figure 7. Edge placement introduces reading uncertainty in addition to the rounding. Differences of a few hundred particles in Figure 7 cannot establish a reproducible process difference. Original wafer-scan files and independent replicate distributions were unavailable for this comparison. Tests A and G use the published bounds directly. [Figure readings](particle_readings.csv)
 
+The one-pixel sensitivity moves only the top of the bar by one pixel in each direction, then applies the same rounding as the central estimate. The tick locations stay fixed. The resulting range describes the choice of a pixel row and excludes scanner repeatability, calibration uncertainty and wafer variation. The columns are blank for a reported inequality.
+
 ## Rinsing and residue identification
 
 The rinse-screen discussion assigns Rinse B to material 701, while the Figure 7 discussion names Rinse A. The 701 comparison follows the authors' grouping, with rinse identity unresolved. Material 230 used sequence C. The rinse-monitor wafer counts are excluded from both coated-wafer comparisons.

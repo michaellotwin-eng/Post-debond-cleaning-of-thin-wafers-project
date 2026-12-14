@@ -26,6 +26,10 @@ Bahena et al. used mesitylene on the bonding film and AZ920 on the release coati
 
 For B to use less fresh mesitylene than C, its allocated bath consumption must be **below 1.75 L per wafer**, assuming equal other solvent losses. This break-even value is the difference between their active dispense volumes (2.50 − 0.75 L). A fab could test it from measured makeup, changeouts and wafer throughput.
 
+The [notebook](reproduce.ipynb) includes a bath calculator. Enter the fresh charge, subsequent makeup and wafers processed over the same bath lifetime. For example, a hypothetical 35 L total charge split across 20 wafers gives a tie at 2.50 L per wafer. Reusing that charge across 25 wafers reduces B to 2.15 L per wafer. The original experiment gives no bath-replacement history.
+
+The [particle comparison](results/cleaning-comparison.csv) also moves each plotted bar edge by one pixel. The rounded E and F ranges meet at 1,900 particles. This sensitivity illustrates why ranking these two by their digitized counts alone is unreliable. A and G retain the published inequalities. The source gives conflicting rinse labels for D–G. [Measurement details](data/measurement-notes.md)
+
 ## Residue on released thin wafers
 
 | Cleaning mode on a taped frame | Examples with no visible resin | Examples with local resin |
@@ -35,6 +39,8 @@ For B to use less fresh mesitylene than C, its allocated bath consumption must b
 | Liquid spray, 300 s | 5 of 5 | 0 of 5 |
 
 All three modes used p-menthane followed by an IPA rinse. The two-fluid method matched the five-minute liquid spray on visual inspection with four fewer minutes of active cleaning. Flow rates were unavailable, so solvent savings cannot be calculated for this series. The denominator counts adhesive-stack examples. Two additional stacks lacked cleanup results. [Example-level data](data/released-wafer-residue.csv) · [Calculated totals](results/residue-by-mode.csv)
+
+Matching within each stack shows which examples changed. Examples 2–5 improved with either the longer liquid spray or the two-fluid clean. Example 1 was already visually clean. Both comparative stacks are retained as unpaired in the [example-level contrasts](results/paired-residue.csv).
 
 ![Solvent use and particle counts on coated monitors, alongside cleaning grades for released wafers](figures/cleaning-outcomes.png)
 

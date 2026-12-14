@@ -59,10 +59,10 @@ def make_figure():
 
     label(391, 265, "B   Released 50 µm wafers on frames", 15, bold=True)
     label(391, 245, "Visible resin after cleaning and IPA rinse", 11, muted)
-    examples = [row for row in read_rows(ROOT / "data/released-wafer-residue.csv")
-                if row["spray_60s"] != "untested"]
     modes = [("spray_60s", "Liquid spray, 60 s"), ("two_fluid_60s", "Two-fluid, 60 s"),
              ("spray_300s", "Liquid spray, 300 s")]
+    examples = [row for row in read_rows(ROOT / "data/released-wafer-residue.csv")
+                if any(row[mode] != "untested" for mode, _ in modes)]
     label(648, 218, "Laminate example", 10, muted, align="center")
     for i, row in enumerate(examples):
         x = 576 + i * 36
@@ -73,9 +73,12 @@ def make_figure():
                 plot.setStrokeColor(HexColor(teal))
                 plot.setLineWidth(1.9)
                 plot.circle(x, y, 6)
-            else:
+            elif row[mode] == "local":
                 plot.setFillColor(HexColor(orange))
                 plot.rect(x - 5.5, y - 5.5, 11, 11, fill=1, stroke=0)
+            else:
+                grade = {"untested": "N/A", "widespread": "Full"}[row[mode]]
+                label(x, y - 3, grade, 9, align="center")
     for j, (_, name) in enumerate(modes):
         label(391, 164 - j * 39, name, 11)
     label(391, 48, "Open circle   No visible resin", 10, teal, True)
