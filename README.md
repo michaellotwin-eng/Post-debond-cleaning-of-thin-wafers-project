@@ -57,3 +57,5 @@ Run `python analyze.py` from the repository root with Python 3. The calculation 
 To regenerate the figure, install the packages in `requirements-figures.txt` and run `python plot_results.py`. [Monitor results CSV](results/cleaning-comparison.csv) · [Released-wafer results CSV](results/residue-by-mode.csv)
 
 The [MIT license](LICENSE) covers the original project code and documentation. The source publications retain their own terms.
+
+<!-- Summary of post-debond residue, solvent use and cleaning time. -->
