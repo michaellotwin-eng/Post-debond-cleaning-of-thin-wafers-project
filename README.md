@@ -44,9 +44,9 @@ Matching within each stack shows which examples changed. Examples 2–5 improved
 
 ![Solvent use and particle counts on coated monitors, alongside cleaning grades for released wafers](figures/cleaning-outcomes.png)
 
-## What changes on a thinned product wafer?
+## Handling constraints for thinned product wafers
 
-A TriQuint Richardson study describes a six-inch acoustic-device process that thinned substrates to as little as 100 µm. After debond, the team cleaned wafers on taped frames using repeated dynamic dispenses. Solvent puddles could make the tape sag and cause vacuum errors. This gives a practical criterion for the next comparison alongside particles and residue: can the wafer complete the clean on its support without a handling fault? The TriQuint process used a different adhesive and remover. [Bhatia et al., CS MANTECH 2013, pp. 51–52](https://csmantech.org/wp-content/acfrcwduploads/field_5e8cddf5ddd10/post_2531/017.pdf)
+A TriQuint Richardson study describes a six-inch acoustic-device process that thinned substrates to as little as 100 µm. After debond, the team cleaned wafers on taped frames using repeated dynamic dispenses. Solvent puddles could make the tape sag and cause vacuum errors. The next comparison should record handling faults during cleaning alongside particle counts and residue measurements. The TriQuint process used a different adhesive and remover. [Bhatia et al., CS MANTECH 2013, pp. 51–52](https://csmantech.org/wp-content/acfrcwduploads/field_5e8cddf5ddd10/post_2531/017.pdf)
 
 Xu et al. observed release-layer fragments lodged between solder bumps near a wafer edge after laser debond and cleaning. That finding motivates targeted edge and bump inspection alongside the whole-wafer count. A process engineer can then distinguish a chemistry or topography problem from a frame-handling problem before increasing spray time. [Xu et al., Figures 9–11](https://microsi.com/wp-content/uploads/2020/09/A_Novel_Design_of_Temporary_Bond_Debond_Adhesive_Technology_for_Wafer-Level_Assembly.pdf) · [Proposed qualification study](thin-wafer-validation.md)
 

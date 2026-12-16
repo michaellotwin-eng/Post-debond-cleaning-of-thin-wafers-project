@@ -6,11 +6,11 @@ The engineering decision is whether a shorter spray can meet a product's residue
 
 On 50 µm copper-post silicon, the p-menthane two-fluid clean removed visible resin in five of five tested stack examples at 60 s. The liquid-only clean at the same duration did so in one. This is a reason to include delivery mode as a trial factor if the tool and frame support it. The p-menthane result supplies no AZ920 particle or consumption data. [Release and cleanup tests](https://data.epo.org/publication-server/rest/v1.2/publication-dates/20170802/patents/EP3038148NWB1/document.pdf#page=16)
 
-| Comparison | What to match | Decision it supports |
+| Comparison | Controlled variables | Evaluation criterion |
 |---|---|---|
-| Current qualified process vs candidate spray | Debond lot, product surface, support, rinse, dry and scan recipe | Does the candidate meet the site's particle and residue criteria on released material? |
-| Short vs long spray | Same delivery system, flow, support and incoming wafer population | Does the extra exposure give enough particle reduction to justify solvent and cycle time? |
-| Qualified clean on monitor vs product | Same tool session, material and inspection threshold where metrology permits | Do changes track cleaning performance or the patterned surface and support system? |
+| Current qualified process vs candidate spray | Debond lot, product surface, support, rinse, dry and scan recipe | Compliance with site particle and residue limits on released material |
+| Short vs long spray | Same delivery system, flow, support and incoming wafer population | Particle reduction relative to additional solvent use and cycle time |
+| Qualified clean on monitor vs product | Same tool session, material and inspection threshold where metrology permits | Differences attributable to cleaning performance, surface patterning or wafer support |
 
 Assign comparable wafers from each debond lot across conditions, randomize order within each lot and repeat across independent lots. Use the wafer as the unit of replication. Retain the frame ID, wafer thickness, clean order and any interrupted runs. Set numerical acceptance limits from the product's downstream requirements and choose replication from baseline wafer-to-wafer variation before running the comparison.
 
