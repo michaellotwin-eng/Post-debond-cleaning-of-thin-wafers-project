@@ -21,3 +21,5 @@ Assign comparable wafers from each debond lot across conditions, randomize order
 - **Manufacturing cost.** Meter fresh solvent and rinse per completed wafer and record full cycle time, including loading, rinse, dry and retries. If a bath is used, allocate its makeup and changeout over the wafers processed.
 
 Select the lower-consumption condition among those that meet the predeclared cleanliness and handling limits. If neither spray qualifies, use the residue signature and the handling record to choose between a chemistry change and a delivery change. These are proposed validation measurements. The published datasets do not contain this trial.
+
+<!-- Validation plan for cleaning released thin wafers. -->
